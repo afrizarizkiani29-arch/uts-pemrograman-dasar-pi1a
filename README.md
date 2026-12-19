@@ -1,1 +1,3 @@
-# uts-pemrograman-dasar-pi1a
+- Nama : Afriza Rizkiani
+- NIM : 260305016
+- Kelas : PI 1A
